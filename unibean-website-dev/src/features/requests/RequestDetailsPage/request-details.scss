@@ -1,0 +1,50 @@
+@mixin font-size-information {
+    font-size: 16px;
+    color: #4b5563;
+    font-weight: 600;
+}
+
+.row-request-details {
+    margin: 10px;
+}
+
+.title-request {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+
+    h4 {
+        color: #2ECC71;
+        font-size: 18px;
+    }
+}
+
+.request-information {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 70%;
+    justify-content: space-between;
+
+    label {
+        @include font-size-information();
+        margin-left: 35%;
+    }
+
+    span {
+        @include font-size-information();
+        text-transform: uppercase;
+    }
+}
+
+.request-infor-amount {
+    color: #2ECC71 !important;
+    font-weight: 600;
+    margin-left: 5px;
+}
+
+.shape-avatar-request-details-bean {
+    width: 25px;
+    height: 25px;
+}

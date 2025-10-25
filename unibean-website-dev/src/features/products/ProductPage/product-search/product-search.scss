@@ -1,0 +1,30 @@
+$color-btn: white;
+
+@mixin btn-add-color($background) {
+    background-color: $background;
+    color: $color-btn;
+}
+
+.product-filter-header {
+    display: flex;
+}
+
+.filtertabs-search-product {
+    margin-right: 30px;
+}
+
+.btn-add {
+    @include btn-add-color(#2ECC71);
+
+    &:hover {
+        @include btn-add-color(#49a5e3);
+    }
+}
+
+.link-add {
+    color: $color-btn;
+
+    &:hover {
+        color: $color-btn;
+    }
+}

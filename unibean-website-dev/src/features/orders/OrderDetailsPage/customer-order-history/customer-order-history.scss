@@ -1,0 +1,58 @@
+$primary-font-size: 14px;
+
+@mixin width($width) {
+    width: $width;
+}
+
+@mixin price-font-color($color) {
+    color: $color;
+
+    font: {
+        size: $primary-font-size;
+        weight: bold;
+    }
+}
+
+@mixin justifyContentLayout($justify) {
+    align-items: center;
+    justify-content: $justify;
+}
+
+.shape-avatar-product-order-details {
+    @include width(40px);
+    height: fit-content;
+}
+
+.product-order-history-customer {
+    @include width(150px);
+    white-space: break-spaces;
+    word-wrap: break-word;
+    text-align: left;
+    margin-left: 5px;
+}
+
+.order-details-salePrice {
+    display: flex;
+    flex-direction: column;
+}
+
+
+.ant-employed-table-align-order-details-sale {
+    color: rgb(243, 58, 58);
+    font-weight: 600;
+}
+
+.amount-label-wrapper {
+    @include justifyContentLayout(flex-end);
+    display: flex;
+    margin-right: 4%;
+
+    .total-order-label {
+        @include price-font-color(#4b5563);
+        @include width(15%);
+    }
+
+    .total-order-amount {
+        @include price-font-color(rgb(243, 58, 58));
+    }
+}

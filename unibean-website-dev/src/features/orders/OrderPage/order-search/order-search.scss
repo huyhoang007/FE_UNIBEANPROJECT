@@ -1,0 +1,31 @@
+$color-btn: white;
+
+@mixin btn-add-color($background) {
+    background-color: $background;
+    color: $color-btn;
+}
+
+.order-filter-header {
+    display: flex;
+}
+
+.ant-filtertabs {
+    text-align: left;
+    width: 80%;
+}
+
+.btn-add {
+    @include btn-add-color(#2ECC71);
+
+    &:hover {
+        @include btn-add-color(#49a5e3);
+    }
+}
+
+.link-add {
+    color: $color-btn;
+
+    &:hover {
+        color: $color-btn;
+    }
+}

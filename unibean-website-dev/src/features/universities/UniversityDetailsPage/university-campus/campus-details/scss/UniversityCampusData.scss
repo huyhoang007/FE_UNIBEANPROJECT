@@ -1,0 +1,65 @@
+$font-family-description: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+@mixin font-size-campus($color) {
+    font-size: 17px;
+    font-weight: bold;
+    color: $color
+}
+
+@mixin campus-details-display {
+    display: flex;
+    flex-direction: row;
+}
+
+@mixin campus-details-label {
+    @include font-size-campus(black);
+    margin-bottom: 3px;
+    width: fit-content;
+}
+
+@mixin campus-information {
+    @include font-size-campus(red);
+    margin-left: 3px;
+    text-transform: uppercase;
+}
+
+@mixin font-description($size) {
+    font: {
+        size: $size;
+        weight: 600;
+    }
+}
+
+.campus-details-information {
+    @include campus-details-display();
+    justify-content: space-between;
+    width: fit-content;
+
+    label {
+        @include campus-details-label();
+    }
+
+    span {
+        @include campus-information();
+    }
+}
+
+.campus-address {
+    margin-top: 15px;
+
+    label {
+        color: black;
+        font-weight: 600;
+    }
+
+    span {
+        font-weight: 600;
+    }
+}
+
+.campus-details-description {
+    @include font-description(1.7rem);
+    font-family: $font-family-description;
+    text-align: justify;
+    margin-top: 10px;
+}

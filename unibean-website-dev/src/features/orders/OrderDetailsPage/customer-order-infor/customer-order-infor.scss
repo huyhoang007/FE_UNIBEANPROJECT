@@ -1,0 +1,101 @@
+$primary-color-infor: #4b5563;
+$font-weight: 600;
+$primary-font-size-infor: 13px;
+
+@mixin font-size-title {
+    color: #263583;
+    font-size: 14px;
+}
+
+@mixin border-radius($border) {
+    border-radius: $border;
+}
+
+@mixin font-color-infor {
+    font: {
+        size: $primary-font-size-infor;
+        weight: $font-weight;
+    }
+
+    color: $primary-color-infor;
+    margin-bottom: 3px;
+}
+
+@mixin margin($props, $marginValue) {
+    margin-#{$props}: $marginValue;
+}
+
+.icon-order-customer-infor {
+    @include border-radius(10px);
+    background-color: #F0F1F3;
+    padding: 5px;
+}
+
+.card-order-customer-infor {
+    @include margin(top, 30px);
+    height: fit-content;
+}
+
+.order-customer-info-tag {
+    display: flex;
+    width: 100%;
+}
+
+.tag-order-customer {
+    @extend .order-customer-info-tag;
+
+    h4 {
+        @include font-size-title();
+        @include margin(top, 3px);
+        width: 45%;
+    }
+}
+
+
+.order-details-tag {
+    @include border-radius(5px);
+    justify-content: flex-start;
+
+    font: {
+        size: $primary-font-size-infor;
+        weight: $font-weight;
+    }
+
+    text-align: center;
+    width: 140px;
+    height: 30px;
+    padding-top: 3px;
+}
+
+.row-order-details {
+    margin: 5px;
+    justify-content: space-between;
+}
+
+.customer-information-order {
+    display: flex;
+    align-items: center;
+    width: 100%;
+
+    label {
+        @include font-color-infor();
+        @include margin(left, 10px);
+        width: 70%;
+    }
+
+    p {
+        @extend .customer-information-order;
+        @include font-color-infor();
+        justify-content: flex-start;
+    }
+
+    .label-order-details-p-name {
+        @extend p;
+        overflow: hidden;
+    }
+
+    .label-order-details-address {
+        @extend p;
+        text-align: justify;
+    }
+}

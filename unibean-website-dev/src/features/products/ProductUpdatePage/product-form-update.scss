@@ -1,0 +1,49 @@
+.image-edit-product {
+  width: fit-content;
+  height: 100px;
+  gap: 2rem;
+}
+
+$color-btn: white;
+
+@mixin btn-edit-product-color($background) {
+  background-color: $background;
+  color: $color-btn;
+}
+
+.btn-edit-image-div {
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.btn-edit-image {
+  @include btn-edit-product-color(#2ECC71);
+  position: fixed;
+  bottom: 20px;
+  left: 30rem;
+  text-align: center;
+
+  &:hover {
+    @include btn-edit-product-color(#21b658);
+  }
+}
+
+.active-select-state {
+  color: #2ECC71;
+  width: 100%;
+}
+
+.inactive-select-state {
+  color: red;
+  width: 100%;
+}
+
+.container-show-edit-image {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+  align-items: center;
+  max-width: 60rem;
+}

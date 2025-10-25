@@ -1,0 +1,105 @@
+@mixin width($width) {
+  width: $width;
+}
+
+@mixin color($color) {
+  color: $color;
+}
+
+@mixin price($color) {
+  color: $color;
+  display: inline-block;
+}
+
+$height: fit-content;
+$font-weight: 600;
+$font-color-primary: #2ECC71;
+
+.number-header {
+  color: $font-color-primary;
+}
+
+.shape-avatar-product-bean {
+  @include width(25px);
+  height: 25px;
+  margin-bottom: 4px;
+}
+
+.shape-avatar-product {
+  @include width(55px);
+  height: $height;
+  margin-right: 20px;
+}
+
+.title-product-name {
+  @include width(200px);
+  white-space: break-spaces;
+  word-wrap: break-word;
+  text-align: left;
+}
+
+.title-setting-name {
+  @include width(140px);
+  white-space: break-spaces;
+  word-wrap: break-word;
+  text-align: left;
+}
+
+.title-transaction-name {
+  @include width(400px);
+  white-space: break-spaces;
+  word-wrap: break-word;
+  text-align: left;
+}
+
+.p-column-table {
+  font-weight: $font-weight;
+  text-align: left;
+}
+
+.ant-employed-table-align {
+  @include color(#374151);
+  align-items: center;
+  justify-content: space-between;
+  font-weight: 500;
+}
+
+.level-description {
+  @include color(#06a806);
+  text-align: center;
+}
+
+.store-description {
+
+  label {
+    @include width(63px);
+  }
+
+  .sale-price {
+    @include price(rgb(243, 58, 58));
+    font-weight: $font-weight;
+  }
+}
+
+.ant-tag {
+  margin-right: 0;
+}
+
+.status-tag {
+  @include width(120px);
+  height: $height;
+  font-weight: $font-weight;
+  text-align: center;
+  border-radius: 5px;
+  font-size: 13px;
+}
+
+.ant-employed-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.image-pencil {
+  margin-bottom: 9px;
+}

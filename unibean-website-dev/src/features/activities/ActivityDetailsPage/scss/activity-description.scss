@@ -1,0 +1,76 @@
+@mixin label-style() {
+    font-weight: 600;
+    font-size: 17px;
+}
+
+@mixin span-style() {
+    color: #EE4D2D;
+    margin-left: 17px;
+    text-transform: uppercase;
+}
+
+@mixin activity-display() {
+    display: flex;
+    flex-direction: row;
+    margin-top: 10px;
+}
+
+.activity-type-details {
+    @include activity-display();
+    align-items: center;
+
+    label {
+        @include label-style();
+    }
+}
+
+.font-amount-activity {
+    @include label-style();
+}
+
+.activity-details-description-information {
+    @include activity-display();
+    margin-bottom: 10px;
+
+    label {
+        @include label-style();
+    }
+
+    span {
+        @include label-style();
+        @include span-style();
+    }
+}
+
+.activity-details-place-information {
+    @include activity-display();
+    margin-bottom: 10px;
+
+    div:nth-child(1) {
+        margin-right: 10px;
+
+        label {
+            @include label-style();
+        }
+
+        span {
+            @include label-style();
+            @include span-style();
+        }
+    }
+
+    div:nth-of-type(2) {
+        margin-left: 10px;
+
+        label {
+            @include label-style();
+        }
+
+        span {
+            @include label-style();
+            color: #EE4D2D;
+            margin-left: 10px;
+            text-transform: uppercase;
+        }
+    }
+}

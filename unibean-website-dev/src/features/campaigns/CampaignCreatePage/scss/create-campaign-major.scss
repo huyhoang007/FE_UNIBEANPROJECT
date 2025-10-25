@@ -1,0 +1,25 @@
+.div-option-major {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.select-campaign-major .ant-select-selector {
+    height: 50px !important;
+    margin-bottom: 10px;
+}
+
+.select-campaign-major .ant-select-selection-item {
+    height: 40px;
+}
+
+.tag-select-items {
+    display: flex;
+    align-items: center;
+    margin-left: 2px;
+}
+
+.font-empty {
+    color: black;
+}

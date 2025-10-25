@@ -1,0 +1,22 @@
+@mixin margin-top-bottom($top, $bottom) {
+    margin: {
+        top: $top;
+        bottom: $bottom;
+    }
+}
+
+.btn-header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+.product-details-card {
+    @include margin-top-bottom(20px, 20px);
+}
+
+.line-break-product-details {
+    @include margin-top-bottom(25px, 25px);
+    border-color: #F8F8F8;
+}

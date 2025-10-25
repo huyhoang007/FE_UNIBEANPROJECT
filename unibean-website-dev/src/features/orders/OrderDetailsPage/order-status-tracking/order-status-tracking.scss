@@ -1,0 +1,65 @@
+@mixin icon-status-order-color($background) {
+    background-color: $background;
+    padding: 7px;
+    border-radius: 15px;
+}
+
+@mixin display-order-status {
+    display: flex;
+    align-items: center;
+}
+
+@mixin background-color($backgroundColor) {
+    background-color: $backgroundColor
+}
+
+.icon-finished {
+    @include icon-status-order-color(#CAF5DC);
+}
+
+.icon-unfinished {
+    @include icon-status-order-color(#F0F1F3);
+}
+
+.icon-cancelled {
+    @include icon-status-order-color(rgb(247, 214, 214));
+}
+
+.order-status-tracker {
+    @include display-order-status();
+    margin-right: 20px;
+}
+
+.order-status-tracker-icon {
+    width: 40px;
+    height: 40px;
+    margin-right: 10px;
+}
+
+.order-status-progress-bar {
+    @include display-order-status();
+}
+
+.order-status-progress-bar-line {
+    @include background-color(#ccc);
+    flex-grow: 1;
+    height: 2px;
+    margin: 0 10px;
+}
+
+/* Optional styles for highlighting completed steps */
+.order-status-progress-bar-line.completed {
+    @include background-color(#00a0e9);
+}
+
+.highlight-progressbar {
+    @include background-color(#2ECC71);
+}
+
+.highlight-progressbar-cancelled {
+    @include background-color(red);
+}
+
+.title-status-tracker {
+    color: #263583;
+}

@@ -1,0 +1,13 @@
+import { useQuery } from "@tanstack/react-query";
+import storageService from "../../services/storageService";
+import { getTitles } from "../../store/api/apiDashboard";
+
+export function useTitles() {
+  const adminId = storageService.getLoginId();
+  const { isLoading, data: titlesAdmin } = useQuery({
+    queryFn: () => getTitles(adminId),
+    queryKey: ["titlesAdmin"],
+  });
+
+  return { isLoading, titlesAdmin };
+}

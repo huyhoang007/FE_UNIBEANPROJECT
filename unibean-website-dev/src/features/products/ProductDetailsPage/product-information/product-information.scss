@@ -1,0 +1,30 @@
+$font-family-information-product: Arial, Helvetica, sans-serif;
+
+@mixin font-size-information($prop, $marginValue) {
+    font: {
+        size: 17px;
+        weight: bold;
+    }
+
+    margin-#{$prop}: $marginValue;
+}
+
+.product-details-information-title {
+    font-family: $font-family-information-product;
+    margin-top: 20px;
+}
+
+.product-details-information {
+    display: flex;
+    flex-direction: row;
+
+    label {
+        @include font-size-information(bottom, 3px);
+        color: #506690;
+        width: 150px;
+    }
+
+    span {
+        @include font-size-information(left, 10px);
+    }
+}

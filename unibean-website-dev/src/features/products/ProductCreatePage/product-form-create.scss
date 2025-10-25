@@ -1,0 +1,38 @@
+$border-radius-box: 10px;
+
+.btn-header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.product-create-title {
+    color: #21b658;
+    font-size: 17px;
+}
+
+.product-select-card {
+    margin-left: 30px;
+    margin-bottom: 20px;
+}
+
+.product-row {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.card-product-media {
+    border-radius: $border-radius-box;
+    background-color: #F9F9FC;
+    border: 1px dashed gray;
+}
+
+.card-product-price {
+    margin-top: 20px;
+}
+
+.error-message {
+    color: red;
+}

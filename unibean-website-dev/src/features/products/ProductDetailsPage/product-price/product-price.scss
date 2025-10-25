@@ -1,0 +1,92 @@
+@mixin product-details-price-display {
+    display: flex;
+    flex-direction: row;
+}
+
+@mixin color-price($color) {
+    color: $color;
+}
+
+@mixin width-price($width) {
+    width: $width;
+}
+
+@mixin height-price($height) {
+    height: $height;
+}
+
+@mixin font-original-price($size, $weight, $color, $decoration) {
+    font: {
+        size: $size;
+        weight: $weight;
+    }
+
+    color: $color;
+
+    @if $decoration =='none' {
+        text-decoration: none;
+    }
+
+    @else {
+        text-decoration: $decoration;
+    }
+}
+
+@mixin line-height-vertical {
+    line-height: 2.2;
+    vertical-align: top;
+}
+
+@mixin font-price-sale($size) {
+    font: {
+        size: $size;
+        weight: 600;
+    }
+}
+
+@mixin background-color($background) {
+    background-color: $background;
+}
+
+$font-family-price: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+
+.product-details-price {
+    @include product-details-price-display();
+    @include height-price(80px);
+    @include background-color(#f7f6f6);
+
+    .product-details-price-children {
+        @include product-details-price-display();
+        @include width-price(420px);
+        justify-content: space-between;
+        align-items: center;
+
+        .product-details-sale-price {
+            @include color-price(rgb(243, 58, 58));
+
+            span {
+                @include font-price-sale(25px);
+
+                margin: {
+                    top: 5px;
+                    left: 60px;
+                }
+            }
+        }
+    }
+}
+
+.product-details-description {
+    @include font-price-sale(17px);
+    font-family: $font-family-price;
+    text-align: justify;
+    margin-top: 20px;
+}
+
+.shape-avatar-product-bean-details {
+    width: 30px;
+    height: 30px;
+    margin-bottom: 10px;
+    margin-left: 5px;
+}

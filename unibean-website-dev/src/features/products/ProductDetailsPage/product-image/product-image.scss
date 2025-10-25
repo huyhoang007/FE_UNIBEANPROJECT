@@ -1,0 +1,84 @@
+@mixin image-size($width, $height) {
+    width: $width;
+    height: $height;
+}
+
+@mixin layout-display {
+    display: flex;
+    justify-content: center;
+}
+
+@mixin position ($position) {
+    position: $position;
+}
+
+@mixin transform($transform) {
+    transform: $transform;
+}
+
+@mixin opacity($opacity) {
+    opacity: $opacity;
+}
+
+.product-details-avatar {
+    text-align: center;
+}
+
+.product-details-avatar-img {
+    @include image-size(fit-content, 220px);
+    max-width: 340px;
+}
+
+.product-carousel-container {
+    @include layout-display();
+}
+
+.product-carousel {
+    @include position(relative);
+    width: 350px;
+}
+
+.carousel-arrow {
+    @include position(absolute);
+    @include transform(translateY(-50%));
+    @include opacity(0.8);
+    top: 50%;
+    background-color: none;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    font-size: 14px;
+    padding: 6px 12px;
+    z-index: 10;
+    border-radius: 10px;
+}
+
+.carousel-arrow-prev {
+    left: 0;
+}
+
+.carousel-arrow-next {
+    right: 0;
+}
+
+.carousel-images {
+    @include layout-display();
+}
+
+.product-image-container {
+    @include position(relative);
+    @include transform(scale(0.9));
+    @include opacity(0.5);
+    margin: 0 2px;
+    transition: transform 0.3s ease-in-out, opacity 0.3s ease-in-out;
+}
+
+.product-image-container.active {
+    @include transform(scale(1));
+    @include opacity(1);
+}
+
+.product-image {
+    @include image-size(100%, 80px);
+    margin-top: 20px;
+}
